@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Amazon Clone</title>
+</head>
+<body>
+
+<div class="page-wrapper" style="padding-top: 100px;">
+    <header>
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="nav-logo border">
+                <a href="https://www.amazon.com" target="_blank">
+                    <div class="logo"></div>
+                </a>
+            </div>
+            <!-- Address -->
+            <a href="https://www.amazon.com/" target="_blank" class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">India</p>
+                </div>
+            </a>
+            <!-- Search -->
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" class="search-input">
+                <div class="search-icon" onclick="focusSearch()">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- Sign in -->
+            <div class="nav-sign border">
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-second">Account & Lists</p>
+            </div>
+            <!-- Return -->
+            <div class="nav-return border">
+                <p><span>Return</span></p>
+                <p class="nav-second">& orders</p>
+            </div>
+            <!-- Cart -->
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </div>
+        </div>
+        <!-- Second panel -->
+        <div class="panel ">
+            <div class="panel-icon" onclick="openMenu()">
+                <i class="fa-solid fa-bars"></i>
+                <p class="all">All</p>
+            </div>
+            <div class="panel-option ">
+                <p>Amazon Haul</p>
+                <p>Medical Care</p>
+                <p>Amazon Basics</p>    
+                <p>Best Sellers</p> 
+                <p>Prime</p>
+                <p>Books</p>
+                <p>New Releases</p> 
+                <p>Today's Deals</p>
+                <p>Groceries</p>
+            </div>
+            <div class="panel-deals">
+                Shop deals in Elelectronics
+            </div>
+        </div>
+    </header>
+
+<!-- all menu  -->
+ <!-- Dark background overlay -->
+<div id="overlay" onclick="closeMenu()"></div>
+
+<!-- Side menu -->
+<div id="sideMenu">
+
+    <!-- top header -->
+    <div class="menu-header">
+        <i class="fa-solid fa-user"></i>
+        Hello, sign in
+
+        <!-- close button -->
+        <span class="close-btn" onclick="closeMenu()">&times;</span>
+    </div>
+
+    <!-- menu items -->
+    <div class="menu-content">
+
+        <h3>Trending</h3>
+        <p>Best Sellers</p>
+        <p>New Releases</p>
+        <p>Movers & Shakers</p>
+        <hr>
+
+        <h3>Digital Content & Devices</h3>
+        <p>Prime Video</p>
+        <p>Amazon Music</p>
+        <p>Echo & Alexa</p>
+        <p>Fire TV</p>
+        <p>Amazon Luna</p>
+        <p>Amazon photos</p>
+        <p>Amazon Appstore</p>
+       
+        <hr>
+
+        <h3>Shop by Department</h3>
+        <p>Clothing, Shoes, Jewelry</p>
+        <p>Books</p>
+        <p>Amazon Fresh</p>
+        <p>Computers</p>
+        <p>pets</p>
+        <p>Handmade</p>
+        <p>Sports & Outdoors</p>
+        <p> Automotive</p>
+
+    </div>
+
+</div>
+ <!-- yaha thak  -->
+
+<!-- hero section  -->
+  <div class="hero-section">
+    <a href="https://www.amazon.com/dp/B0CXRRF584/ref=ods_gw_GW_US_EN_AUCC_AA_FEB26_H1_Y_LA_C-1435_5nq68f2qze/?_encoding=UTF8&pd_rd_w=4Rs4P&content-id=amzn1.sym.ba8e62f0-f703-47fe-b107-12a3d5a97f91&pf_rd_p=ba8e62f0-f703-47fe-b107-12a3d5a97f91&pf_rd_r=V6PJ9SFC5KX0FWMMPCA5&pd_rd_wg=jzOkM&pd_rd_r=861a4604-c9a1-4e40-8043-11390af35083&ref_=pd_hp_d_hero_unk"
+       target="_blank"
+       class="hero-link">
+    </a>
+</div>
+
+    <!-- shop section  -->
+     <div class="shop-section">
+ <!-- For 1  -->
+    <div class="box">
+        <h2>Curated vacation looks</h2>
+
+        <div class="box-content">
+
+            <div class="item">
+                <img data-box-image="box1Swim">
+                <p>Swim</p>
+            </div>
+
+            <div class="item">
+                <!-- <a href=""></a> -->
+                <img data-box-image="box1Beauty">
+                <p>Beauty</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box1Accessories">
+                <p>Accessories</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box1Apparel">
+                <p>Apparel</p>
+            </div>
+
+        </div>
+        <a href="https://www.amazon.com/stores/luxury/page/077EFA13-1666-4DD9-BBAD-4C4E1CA2F515/?_encoding=UTF8&ref_=lx_bd_sf_bn_resort_hp&pd_rd_w=p6lqP&content-id=amzn1.sym.6b021132-9c47-42a2-b9f3-23894c8dafdb&pf_rd_p=6b021132-9c47-42a2-b9f3-23894c8dafdb&pf_rd_r=TNAN9WRPHNECFDEKN7NA&pd_rd_wg=nvplV&pd_rd_r=2200ead8-ddea-439e-90f6-297868409685">Shop resort wear</a>
+    </div>
+     <!-- For 2  -->
+       <div class="box">
+        <h2>15% off select designer brands</h2>
+
+        <div class="box-content">
+
+            <div class="item">
+                <img data-box-image="box2Chanel">
+                <p>chanel</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box2LouisVuitton">
+                <p>Louis Vuitton</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box2Dior">
+                <p>Dior</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box2Fendi">
+                <p>Fendi</p>
+            </div>
+
+        </div>
+        <a href="https://www.amazon.com/s/?_encoding=UTF8&i=luxury&bbn=207247666011&rh=n%3A207247666011&s=featured-rank&fs=true&ds=v1%3AmBMXYlW0RAnDZXqhzZOphRHu7cCY9xK0RwZQC3ujk5c&qid=1769533603&ref=sr_st_featured-rank&pd_rd_w=kcOmO&content-id=amzn1.sym.50a303e7-2d13-47fd-9f2a-c535188d0f02&pf_rd_p=50a303e7-2d13-47fd-9f2a-c535188d0f02&pf_rd_r=TNAN9WRPHNECFDEKN7NA&pd_rd_wg=nvplV&pd_rd_r=2200ead8-ddea-439e-90f6-297868409685&ref_=pd_hp_d_atf_unk"> Shop pre-loved luxury</a>
+    </div>
+ <!-- For 3  -->
+  <div class="box">
+        <h2>Discover luxury brands</h2>
+
+        <div class="box-content">
+
+            <div class="item">
+                <img data-box-image="box3MoonBoot">
+                <p>Moon boot</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box3PerfectMoment">
+                <p>perfect Moment</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box3Altuzarra">
+                <p>Altuzarra</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box3DrBarbaraStrum">
+                <p>Dr . Barbara strum</p>
+            </div>
+
+        </div>
+        <a href="https://www.amazon.com/stores/luxurystores/page/B6BC6264-7221-424B-9191-DAE2BCF963A2/?_encoding=UTF8&ref=luxury_stores_dsk_sn_logo-10386_t1&pd_rd_w=0YFyQ&content-id=amzn1.sym.332e26c3-a65c-4884-8689-a1eb91c324cd&pf_rd_p=332e26c3-a65c-4884-8689-a1eb91c324cd&pf_rd_r=TNAN9WRPHNECFDEKN7NA&pd_rd_wg=nvplV&pd_rd_r=2200ead8-ddea-439e-90f6-297868409685&ref_=pd_hp_d_atf_unk"> Shop  designer brands</a>
+    </div>
+
+     <!-- For box 4  -->
+   <div class="box">
+        <h2>New on Amazon: Everlane</h2>
+
+        <div class="box-content">
+
+            <div class="item">
+                <img data-box-image="box4WomenClothing">
+                <p>Women's clothing</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box4MenClothing">
+                <p>Men's clothing</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box4Denim">
+                <p>Denim</p>
+            </div>
+
+            <div class="item">
+                <img data-box-image="box4Accessories">
+                <p>Accessories</p>
+            </div>
+
+        </div>
+        <a href="https://www.amazon.com/stores/page/A619130A-1B2D-40BD-9658-401955BF3EB4/?_encoding=UTF8&ingress=0&visitId=065ffb84-66d4-447c-8805-c82ead45b3ea&pd_rd_w=8DZPs&content-id=amzn1.sym.0a8527ed-c4ff-49db-96ec-a8c7b037387c&pf_rd_p=0a8527ed-c4ff-49db-96ec-a8c7b037387c&pf_rd_r=TNAN9WRPHNECFDEKN7NA&pd_rd_wg=gA01j&pd_rd_r=ea0a6cb5-078b-49c3-a331-e2116cc27b7d&ref_=pd_hp_d_btf_unk">Shop elevated basics </a>
+    </div>
+    
+
+    
+     </div>
+
+     <section class="feature-section">
+        <div class="feature-header">
+            <div>
+                <p class="section-kicker">Interactive shopping</p>
+                <h2>Today's picks for your storefront</h2>
+            </div>
+            <div class="feature-stats">
+                <span>Wishlist: <strong id="wishlist-count">0</strong></span>
+                <span>Cart: <strong id="cart-summary-count">0</strong></span>
+            </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <article class="product-card" data-name="Moon Boot Snow Style" data-category="Fashion" data-price="149">
+                <button class="wishlist-btn" type="button" aria-label="Save Moon Boot Snow Style">&#9825;</button>
+                <img data-box-image="box3MoonBoot" alt="Moon Boot Snow Style">
+                <p class="product-category">Fashion</p>
+                <h3>Moon Boot Snow Style</h3>
+                <p class="product-price">$149</p>
+                <div class="product-meta">
+                    <span>4.8 rating</span>
+                    <span>Free delivery</span>
+                </div>
+                <button class="shop-btn add-to-cart-btn" type="button">Add to cart</button>
+            </article>
+
+            <article class="product-card" data-name="Designer Beauty Essentials" data-category="Beauty" data-price="89">
+                <button class="wishlist-btn" type="button" aria-label="Save Designer Beauty Essentials">&#9825;</button>
+                <img data-box-image="box1Beauty" alt="Designer Beauty Essentials">
+                <p class="product-category">Beauty</p>
+                <h3>Designer Beauty Essentials</h3>
+                <p class="product-price">$89</p>
+                <div class="product-meta">
+                    <span>4.6 rating</span>
+                    <span>Best seller</span>
+                </div>
+                <button class="shop-btn add-to-cart-btn" type="button">Add to cart</button>
+            </article>
+
+            <article class="product-card" data-name="Everlane Denim Edit" data-category="Clothing" data-price="74">
+                <button class="wishlist-btn" type="button" aria-label="Save Everlane Denim Edit">&#9825;</button>
+                <img data-box-image="box4Denim" alt="Everlane Denim Edit">
+                <p class="product-category">Clothing</p>
+                <h3>Everlane Denim Edit</h3>
+                <p class="product-price">$74</p>
+                <div class="product-meta">
+                    <span>4.7 rating</span>
+                    <span>New arrival</span>
+                </div>
+                <button class="shop-btn add-to-cart-btn" type="button">Add to cart</button>
+            </article>
+
+            <article class="product-card" data-name="Premium Travel Accessories" data-category="Accessories" data-price="59">
+                <button class="wishlist-btn" type="button" aria-label="Save Premium Travel Accessories">&#9825;</button>
+                <img data-box-image="box1Accessories" alt="Premium Travel Accessories">
+                <p class="product-category">Accessories</p>
+                <h3>Premium Travel Accessories</h3>
+                <p class="product-price">$59</p>
+                <div class="product-meta">
+                    <span>4.5 rating</span>
+                    <span>Popular pick</span>
+                </div>
+                <button class="shop-btn add-to-cart-btn" type="button">Add to cart</button>
+            </article>
+        </div>
+
+        <p class="search-feedback" id="search-feedback">Search the store to filter these featured products.</p>
+     </section>
+     
+     
+     <!-- javascript addition  -->
+      <script src="box-images.js"></script>
+      <script>
+
+let cartCount = 0;
+let wishlistCount = 0;
+const saleEndDate = new Date("2026-03-20T23:59:59");
+
+function applyBoxImages() {
+    const imageMap = window.BOX_IMAGES || {};
+    const boxImages = document.querySelectorAll("[data-box-image]");
+
+    boxImages.forEach((image) => {
+        const imageKey = image.dataset.boxImage;
+        const imagePath = imageMap[imageKey];
+
+        if (imagePath) {
+            image.src = imagePath;
+        }
+    });
+}
+
+function applyBackgroundImages() {
+    const imageMap = window.BOX_IMAGES || {};
+    const root = document.documentElement;
+
+    if (imageMap.logoAmazon) {
+        root.style.setProperty("--logo-image", `url("${imageMap.logoAmazon}")`);
+    }
+
+    if (imageMap.heroSection) {
+        root.style.setProperty("--hero-section-image", `url("${imageMap.heroSection}")`);
+    }
+}
+
+// menu open function
+function openMenu(){
+    document.getElementById("sideMenu").style.left = "0";
+    document.getElementById("overlay").style.display = "block";
+}
+
+// menu close function
+function closeMenu(){
+    document.getElementById("sideMenu").style.left = "-300px";
+    document.getElementById("overlay").style.display = "none";
+}
+
+function focusSearch() {
+    const searchInput = document.querySelector(".search-input");
+    searchInput.focus();
+}
+
+function updateCartUI() {
+    document.getElementById("cart-count").textContent = cartCount;
+    document.getElementById("cart-summary-count").textContent = cartCount;
+}
+
+function updateWishlistUI() {
+    document.getElementById("wishlist-count").textContent = wishlistCount;
+}
+
+function startDealCountdown() {
+    function renderCountdown() {
+        const now = new Date();
+        const timeLeft = saleEndDate - now;
+
+        if (timeLeft <= 0) {
+            document.getElementById("deal-timer").innerHTML = "<p class='deal-ended'>This deal has ended. New offers coming soon.</p>";
+            return;
+        }
+
+        const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeLeft / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((timeLeft / (1000 * 60)) % 60);
+        const seconds = Math.floor((timeLeft / 1000) % 60);
+
+        document.getElementById("days").textContent = String(days).padStart(2, "0");
+        document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+        document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+        document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    renderCountdown();
+    setInterval(renderCountdown, 1000);
+}
+
+function attachProductActions() {
+    const wishlistButtons = document.querySelectorAll(".wishlist-btn");
+    const cartButtons = document.querySelectorAll(".add-to-cart-btn");
+
+    wishlistButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            const isActive = button.classList.toggle("active");
+            button.innerHTML = isActive ? "&#10084;" : "&#9825;";
+            wishlistCount += isActive ? 1 : -1;
+            updateWishlistUI();
+        });
+    });
+
+    cartButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            cartCount += 1;
+            updateCartUI();
+            button.textContent = "Added";
+            setTimeout(() => {
+                button.textContent = "Add to cart";
+            }, 1200);
+        });
+    });
+}
+
+function setupSearchFilter() {
+    const searchInput = document.querySelector(".search-input");
+    const cards = document.querySelectorAll(".product-card");
+    const feedback = document.getElementById("search-feedback");
+
+    searchInput.addEventListener("input", (event) => {
+        const query = event.target.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+            const name = card.dataset.name.toLowerCase();
+            const category = card.dataset.category.toLowerCase();
+            const matches = name.includes(query) || category.includes(query);
+
+            card.style.display = matches || query === "" ? "grid" : "none";
+
+            if (matches || query === "") {
+                visibleCount += 1;
+            }
+        });
+
+        if (query === "") {
+            feedback.textContent = "Search the store to filter these featured products.";
+        } else if (visibleCount > 0) {
+            feedback.textContent = `${visibleCount} featured product(s) match "${event.target.value}".`;
+        } else {
+            feedback.textContent = `No featured products found for "${event.target.value}".`;
+        }
+    });
+}
+
+// back to top function
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// show back to top button on scroll
+window.onscroll = function() {
+    var button = document.getElementById("back-to-top");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        button.style.display = "block";
+    } else {
+        button.style.display = "none";
+    }
+};
+
+// Always scroll to top on reload (fix for fixed nav)
+document.addEventListener("DOMContentLoaded", function() {
+    applyBoxImages();
+    applyBackgroundImages();
+});
+
+window.onload = function() {
+    window.scrollTo(0, 0);
+    updateCartUI();
+    updateWishlistUI();
+    startDealCountdown();
+    attachProductActions();
+    setupSearchFilter();
+};
+
+</script>
+      <!-- yaha thak  -->
+
+     <!-- Second part of box  -->
+<!-- Related items section -->
+<div class="related-section">
+
+    <div class="related-header">
+        <h2>Related to items you've viewed</h2>
+        <a href="https://www.amazon.com/hz/mobile/mission/?_encoding=UTF8&p=ycfo6m5WUhDrKTHqpBzyOpjCpYgw4KMTQ1L21hE53tisNvmWLe1HQOt4Lvx%2BQaouDVAAPjjuLGUPNgDPERBbqny%2FsNvh2a34cQRSTwLhc7DpUnx8U2kMIJivlN3bNKK843NDjeddFkm%2BSwUyGKUprgLPHfRWztWxz5HSRUDu8aX9qrokfsdcNA2Do2YxQ48eWJrejSDHDIA7wIqtYnAv9Dq8w3W%2B1ddUec20eySca0E4kjxZG6K0Ed3KXiRMOdxig2eFVG7Hw%2BwKDhtdi4JIDSH92RsNpr1MnCSNn41aSrcLl5auY1FBxWLC66iJSCB6Hr9tsBqqJ%2FIWwc7BjxqFryeNAUK3LK1XAeZC52R5uJySzyBlzmdf6vvr8pMJYblk9hwVOj%2FiMFN%2BEDO%2BKIcKdtTtXaSHPKHrqzJsvfk0BekbywHJLFqQxBIh1ylD%2BCFLTIzh7ylxhW2m5YqzLP4bm8N6ZiTYjzb3K5UcZcFLFCE%3D&pd_rd_w=es5qx&content-id=amzn1.sym.9c7b99cf-e985-4bc9-a541-c9a74e21a3f8%3Aamzn1.symc.050ea944-f1cf-4610-b462-3b604f2f4082&pf_rd_p=9c7b99cf-e985-4bc9-a541-c9a74e21a3f8&pf_rd_r=3CHZPB760KT28QH2WRYQ&pd_rd_wg=rv04p&pd_rd_r=8b82e603-68ff-49c4-b66a-0fb96ad94bf2&ref_=pd_hp_d_btf_ci_mcx_mr_ca_id_hp_d">See more</a>
+    </div>
+
+    <div class="related-products">
+
+        <div class="related-item">
+            <img data-box-image="box5_1">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box5_2">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box5_3" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box5_4" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box5_5" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box5_6" alt="">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Related items section 2 -->
+<div class="related-section">
+
+    <div class="related-header">
+        <h2>Best Sellers in Computers & Accessories</h2>
+        <!-- <a href="https://www.amazon.com/hz/mobile/mission/?_encoding=UTF8&p=ycfo6m5WUhDrKTHqpBzyOpjCpYgw4KMTQ1L21hE53tisNvmWLe1HQOt4Lvx%2BQaouDVAAPjjuLGUPNgDPERBbqny%2FsNvh2a34cQRSTwLhc7DpUnx8U2kMIJivlN3bNKK843NDjeddFkm%2BSwUyGKUprgLPHfRWztWxz5HSRUDu8aX9qrokfsdcNA2Do2YxQ48eWJrejSDHDIA7wIqtYnAv9Dq8w3W%2B1ddUec20eySca0E4kjxZG6K0Ed3KXiRMOdxig2eFVG7Hw%2BwKDhtdi4JIDSH92RsNpr1MnCSNn41aSrcLl5auY1FBxWLC66iJSCB6Hr9tsBqqJ%2FIWwc7BjxqFryeNAUK3LK1XAeZC52R5uJySzyBlzmdf6vvr8pMJYblk9hwVOj%2FiMFN%2BEDO%2BKIcKdtTtXaSHPKHrqzJsvfk0BekbywHJLFqQxBIh1ylD%2BCFLTIzh7ylxhW2m5YqzLP4bm8N6ZiTYjzb3K5UcZcFLFCE%3D&pd_rd_w=es5qx&content-id=amzn1.sym.9c7b99cf-e985-4bc9-a541-c9a74e21a3f8%3Aamzn1.symc.050ea944-f1cf-4610-b462-3b604f2f4082&pf_rd_p=9c7b99cf-e985-4bc9-a541-c9a74e21a3f8&pf_rd_r=3CHZPB760KT28QH2WRYQ&pd_rd_wg=rv04p&pd_rd_r=8b82e603-68ff-49c4-b66a-0fb96ad94bf2&ref_=pd_hp_d_btf_ci_mcx_mr_ca_id_hp_d">See more</a> -->
+    </div>
+
+    <div class="related-products">
+
+        <div class="related-item">
+            <img data-box-image="box6_1">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_2">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_3" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_4" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_5" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_6" alt="">
+        </div>
+
+        <div class="related-item">
+            <img data-box-image="box6_7" alt="">
+        </div>
+
+         <div class="related-item">
+            <img data-box-image="box6_8" alt="">
+        </div>
+
+         <div class="related-item">
+            <img data-box-image="box6_9" alt="">
+        </div>
+
+
+        <div class="related-item">
+            <img data-box-image="box6_10" alt="">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Back to Top Button -->
+<div id="back-to-top" onclick="scrollToTop()">
+    <i class="fa-solid fa-arrow-up"></i>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Get to Know Us</h3>
+            <ul>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About Amazon</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Amazon Devices</a></li>
+                <li><a href="#">Amazon Science</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Make Money with Us</h3>
+            <ul>
+                <li><a href="#">Sell products on Amazon</a></li>
+                <li><a href="#">Sell on Amazon Business</a></li>
+                <li><a href="#">Sell apps on Amazon</a></li>
+                <li><a href="#">Become an Affiliate</a></li>
+                <li><a href="#">Advertise Your Products</a></li>
+                <li><a href="#">Self-Publish with Us</a></li>
+                <li><a href="#">Host an Amazon Hub</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Amazon Payment Products</h3>
+            <ul>
+                <li><a href="#">Amazon Business Card</a></li>
+                <li><a href="#">Shop with Points</a></li>
+                <li><a href="#">Reload Your Balance</a></li>
+                <li><a href="#">Amazon Currency Converter</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Let Us Help You</h3>
+            <ul>
+                <li><a href="#">Amazon and COVID-19</a></li>
+                <li><a href="#">Your Account</a></li>
+                <li><a href="#">Your Orders</a></li>
+                <li><a href="#">Shipping Rates & Policies</a></li>
+                <li><a href="#">Returns & Replacements</a></li>
+                <li><a href="#">Manage Your Content and Devices</a></li>
+                <li><a href="#">Amazon Assistant</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-logo">
+            <div class="logo"></div>
+        </div>
+        <div class="footer-links">
+            <a href="#">Conditions of Use</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Your Ads Privacy Choices</a>
+        </div>
+        <div class="footer-copyright">
+            &copy; 1996-2026, Amazon.com, Inc. or its affiliates
+        </div>
+    </div>
+    </footer>
+</div> <!-- end page-wrapper -->
+
+</body>
+</html>
