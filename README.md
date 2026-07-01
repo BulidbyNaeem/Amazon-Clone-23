@@ -4,7 +4,6 @@ A simple Amazon homepage clone built with **HTML**, **CSS**, and **JavaScript**.
 
 ## 🚀 Live Demo
 
-👉 https://amazon-clone-green-eight.vercel.app/
 
 
 
